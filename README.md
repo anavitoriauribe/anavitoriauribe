@@ -24,7 +24,7 @@
 
 <br/>
 
-### 🛠 Tecnologias e Ferramentas
+### ᯤ Tecnologias e Ferramentas
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-9D4EDD?style=for-the-badge&logo=html5&logoColor=white" />
