@@ -12,11 +12,11 @@
 
 <br/>
 
-### 💜 Sobre mim
+### 🪻༘ Sobre mim
 
-- 🌸 Olá! Eu sou a **Ana Vitória**, estudante e desenvolvedora focada em **Desenvolvimento de Sistemas**.
-- 💻 Atualmente estou aprendendo **Tecnologias de Back-End e Front-End** e construindo projetos práticos para aprimorar minhas habilidades.
-- ✨ Sempre em busca de novos desafios e evolução na área de programação.
+- ⋆.˚ Olá! Eu sou a **Ana Vitória**, estudante e desenvolvedora focada em **Desenvolvimento de Sistemas**.
+- 🖳 Atualmente estou aprendendo **Tecnologias de Back-End e Front-End** e construindo projetos práticos para aprimorar minhas habilidades.
+- ⋆.˚ Sempre em busca de novos desafios e evolução na área de programação.
 
 <br/>
 
@@ -25,7 +25,7 @@
 
 <br/>
 
-### 🛠️ Tecnologias e Ferramentas
+### 🛠 Tecnologias e Ferramentas
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-9D4EDD?style=for-the-badge&logo=html5&logoColor=white" />
@@ -41,16 +41,16 @@
 
 <br/>
 
-### 📊 Estatísticas no GitHub
+### 🗠 Estatísticas no GitHub
 
 <div align="center">
-  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=anavitoriauribe&show_icons=true&include_all_commits=true&count_private=true&theme=synthwave&bg_color=1a1025&title_color=d8b4fe&icon_color=c084fc&text_color=f3e8ff&border_color=7e22ce"/>
-  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anavitoriauribe&layout=compact&langs_count=7&theme=synthwave&bg_color=1a1025&title_color=d8b4fe&text_color=f3e8ff&border_color=7e22ce"/>
+  <img height="175em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=anavitoriauribe&show_icons=true&include_all_commits=true&count_private=true&theme=synthwave&bg_color=1a1025&title_color=d8b4fe&icon_color=c084fc&text_color=f3e8ff&border_color=7e22ce"/>
+  <img height="175em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=anavitoriauribe&layout=compact&langs_count=7&theme=synthwave&bg_color=1a1025&title_color=d8b4fe&text_color=f3e8ff&border_color=7e22ce"/>
 </div>
 
 <br/>
 
-### 💌 Onde me encontrar
+### ✉︎ Onde me encontrar
 
 <div align="center">
   <a href="https://linkedin.com/in/ana-vitória-uribe-4247963b7" target="_blank">
@@ -65,5 +65,5 @@
 
 <!-- Rodapé animado -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25&height=100&section=footer" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=D8B4FE&height=100&section=footer" width="100%"/>
 </div>
